@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yıldıray Öcal — Bilgisayar Mühendisi · DevOps</title>
+  <meta name="claude:search" content="A dark, bilingual (Turkish/English) personal portfolio website for a computer engineer working in DevOps and machine learning. Visitors read an about section, experience timeline, project cards, a list of Medium articles, skills and certifications, and find contact links. It has an animated network background in the hero, like a developer resume or CV site." />
+  <meta name="description" content="Yıldıray Öcal — Bilgisayar Mühendisi, DevOps Sistem Yöneticisi ve İnönü Üniversitesi Yazılım Mühendisliği yüksek lisans öğrencisi. Projeler, yazılar ve araştırmalar." />
+  <meta name="author" content="Yıldıray Öcal" />
+  <meta property="og:title" content="Yıldıray Öcal — Bilgisayar Mühendisi · DevOps" />
+  <meta property="og:description" content="DevOps, makine öğrenmesi, graf veritabanları ve miselyum ilhamlı yazılım mimarileri." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0e1310" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <link rel="stylesheet" href="assets/css/fonts.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">İçeriğe geç</a>
+
+  <header class="topbar" id="topbar">
+    <a href="#top" class="brand" aria-label="Ana sayfa"><span class="brand-mark">YÖ</span></a>
+    <nav class="nav" id="nav" aria-label="Ana menü"></nav>
+    <div class="topbar-actions">
+      <button class="lang" id="langBtn" type="button" aria-label="Dil değiştir / Switch language">EN</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menü" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <canvas id="network" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <p class="eyebrow mono" id="heroLoc"></p>
+        <h1 class="hero-name">Yıldıray<br /><em>Öcal</em></h1>
+        <p class="hero-role" id="heroRole"></p>
+        <p class="hero-tagline" id="heroTagline"></p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" id="ctaContact" href="#contact"></a>
+          <a class="btn btn-ghost" id="ctaCv" href="#" download></a>
+        </div>
+        <ul class="socials" id="heroSocials"></ul>
+      </div>
+      <div class="scroll-hint mono" aria-hidden="true">↓</div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-head"><span class="num mono">01</span><h2 data-sec="about"></h2></div>
+      <div class="about-grid">
+        <div class="about-text" id="aboutText"></div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE + EDUCATION -->
+    <section class="section" id="experience">
+      <div class="section-head"><span class="num mono">02</span><h2 data-sec="experience"></h2></div>
+      <ol class="timeline" id="timeline"></ol>
+      <h3 class="sub-head" data-sec="education"></h3>
+      <div class="edu-grid" id="education"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-head"><span class="num mono">03</span><h2 data-sec="projects"></h2></div>
+      <div class="projects" id="projectsGrid"></div>
+
+    </section>
+
+    <!-- WRITING -->
+    <section class="section" id="writing">
+      <div class="section-head"><span class="num mono">04</span><h2 data-sec="writing"></h2></div>
+      <div class="writing-head">
+        <p class="muted" id="writingIntro"></p>
+        <a class="link-arrow" id="allPosts" target="_blank" rel="noopener"></a>
+      </div>
+      <ul class="posts" id="posts"></ul>
+
+      <a class="video-card" id="videoCard" target="_blank" rel="noopener">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+        <span>
+          <span class="video-label mono" data-sec="video"></span>
+          <span class="video-text" id="videoText"></span>
+        </span>
+        <span class="video-cta" id="videoCta"></span>
+      </a>
+    </section>
+
+    <!-- SKILLS + CERTS -->
+    <section class="section" id="skills">
+      <div class="section-head"><span class="num mono">05</span><h2 data-sec="skills"></h2></div>
+      <div class="skills-grid" id="skillsGrid"></div>
+
+      <div class="langs-wrap">
+        <h3 class="sub-head" id="langsHead"></h3>
+        <div class="langs" id="langs"></div>
+      </div>
+
+      <h3 class="sub-head" data-sec="certs"></h3>
+      <ul class="certs" id="certs"></ul>
+      <button class="btn btn-ghost btn-small" id="certToggle" type="button"></button>
+
+      <h3 class="sub-head" data-sec="community"></h3>
+      <ul class="community" id="community"></ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="section-head"><span class="num mono">06</span><h2 data-sec="contact"></h2></div>
+      <p class="contact-text" id="contactText"></p>
+      <a class="contact-mail" id="contactMail"></a>
+      <ul class="socials socials-lg" id="contactSocials"></ul>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span id="year"></span> Yıldıray Öcal</span>
+    <span id="footerNote"></span>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
