@@ -80,9 +80,6 @@
     $("heroRole").textContent = t(ui.role);
     $("heroTagline").textContent = t(ui.tagline);
     $("ctaContact").textContent = t(ui.getInTouch);
-    var cv = $("ctaCv");
-    cv.href = S.cvFile;
-    cv.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>' + esc(t(ui.downloadCv));
     $("heroSocials").innerHTML = socialsHTML();
 
     // about
